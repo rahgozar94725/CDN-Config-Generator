@@ -10,6 +10,8 @@ Vue 3 + Vite + Tailwind SPA, no backend. Deployed to GitHub Pages.
 npm run dev     # vite dev server
 npm run test    # vitest run (colocated src/utils/*.test.js + src/meta/*.test.js)
 npm run build   # vite build -> dist/
+
+npm run setup:merge-driver   # once per clone — see the graph.json gotcha below
 ```
 
 ## Layout
@@ -30,4 +32,5 @@ npm run build   # vite build -> dist/
 - Four gates turn the suite red: the three `src/meta/` suites, plus the V19 round-trip gate below.
 - `vite.config.js` sets `base: '/CDN-Config-Generator/'`. Absolute asset paths break locally and in prod.
 - `src/utils/roundtrip.js` is the V19 round-trip gate: every generated link must re-parse through an *independent* decoder. Its EXPECT map is a spec taken from each scheme's grammar — never update it to match `multiplier.js` (that was the ADR-0007 defect).
+- `graphify-out/graph.json` is tracked and `.gitattributes` marks it `merge=graphify`, but **that attribute only names a driver — the command behind the name lives in `.git/config`, which is never cloned.** Git treats a missing driver as an optional setting, not an error: it prints `Auto-merging graph.json`, silently falls back to the default text merge, and leaves conflict markers inside a 15k-line generated JSON. Run `npm run setup:merge-driver` once per clone; `scripts/setup-merge-driver.sh` holds the real command, so the text at least travels with the code even though the config does not. Prefer the `graphify merge-driver` form the script writes over an absolute interpreter path — the launcher on `PATH` pins its own interpreter in its shebang.
 - Spec invariants live in `SPEC.md` §V; domain vocabulary in `CONTEXT.md`. Changing behaviour means updating the matching V-row.

@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "setup:merge-driver": "sh scripts/setup-merge-driver.sh",
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run",
