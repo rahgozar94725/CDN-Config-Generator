@@ -1,0 +1,500 @@
+{
+  "package.json": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9194832,
+    "ast_hash": "a6303942a5ca0250b79f03a6faae4df8",
+    "semantic_hash": "a6303942a5ca0250b79f03a6faae4df8"
+  },
+  "postcss.config.js": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9194884,
+    "ast_hash": "ef3ba2a81ba19f8ea5ddf625521e96f0",
+    "semantic_hash": "ef3ba2a81ba19f8ea5ddf625521e96f0"
+  },
+  "src/App.vue": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9194908,
+    "ast_hash": "bb1579b43718f900fad56bed1b7e8a40",
+    "semantic_hash": "bb1579b43718f900fad56bed1b7e8a40"
+  },
+  "src/components/ConfigPanel.vue": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.919492,
+    "ast_hash": "2f770ba36bbbfd83de9643dad45e7cd2",
+    "semantic_hash": "2f770ba36bbbfd83de9643dad45e7cd2"
+  },
+  "src/components/ConfigRows.vue": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9194932,
+    "ast_hash": "db222a017f144345fac85c6df921ad9c",
+    "semantic_hash": "db222a017f144345fac85c6df921ad9c"
+  },
+  "src/components/Footer.vue": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.919494,
+    "ast_hash": "e0151c18eb5cff24e571992153357e70",
+    "semantic_hash": "e0151c18eb5cff24e571992153357e70"
+  },
+  "src/components/InputPanel.vue": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.919495,
+    "ast_hash": "79d6069288087a24ea1c447313c39f1d",
+    "semantic_hash": "79d6069288087a24ea1c447313c39f1d"
+  },
+  "src/components/LangSwitcher.vue": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9194963,
+    "ast_hash": "d3964bb16162ecd6ac811f10dee79f09",
+    "semantic_hash": "d3964bb16162ecd6ac811f10dee79f09"
+  },
+  "src/components/OutputPanel.vue": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9194973,
+    "ast_hash": "73d773c3776046c9b893085f8a49be5a",
+    "semantic_hash": "73d773c3776046c9b893085f8a49be5a"
+  },
+  "src/components/ThemeSwitcher.vue": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9194982,
+    "ast_hash": "5bfa775c4307ffda66b69e417bbbe130",
+    "semantic_hash": "5bfa775c4307ffda66b69e417bbbe130"
+  },
+  "src/i18n/index.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9194992,
+    "ast_hash": "7c7b1550ce9464fba5594d468cde1cb7",
+    "semantic_hash": "7c7b1550ce9464fba5594d468cde1cb7"
+  },
+  "src/i18n/locales/en.json": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195006,
+    "ast_hash": "a771e7c8a529b31e28dddd9a5459ee70",
+    "semantic_hash": "a771e7c8a529b31e28dddd9a5459ee70"
+  },
+  "src/i18n/locales/fa.json": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195013,
+    "ast_hash": "c9a9a8460fe2d17caed4603df2b84f21",
+    "semantic_hash": "c9a9a8460fe2d17caed4603df2b84f21"
+  },
+  "src/i18n/locales/ru.json": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195023,
+    "ast_hash": "a8fa0a5efddd5d6f92e76d24b7936dae",
+    "semantic_hash": "a8fa0a5efddd5d6f92e76d24b7936dae"
+  },
+  "src/i18n/locales/zh.json": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195032,
+    "ast_hash": "9d3a7274142aff9c588e8297cfbacd99",
+    "semantic_hash": "9d3a7274142aff9c588e8297cfbacd99"
+  },
+  "src/main.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195042,
+    "ast_hash": "9fe522cd829715dc9a67c5f694b72aee",
+    "semantic_hash": "9fe522cd829715dc9a67c5f694b72aee"
+  },
+  "src/meta/bidi.test.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195051,
+    "ast_hash": "940a2e9c0288738271d5570b14827023",
+    "semantic_hash": "940a2e9c0288738271d5570b14827023"
+  },
+  "src/meta/locales.test.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195058,
+    "ast_hash": "d76ab3d21fe5846532473259067a7277",
+    "semantic_hash": "d76ab3d21fe5846532473259067a7277"
+  },
+  "src/meta/traceability.test.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.919507,
+    "ast_hash": "82954c516dbc574144979a92171c530f",
+    "semantic_hash": "82954c516dbc574144979a92171c530f"
+  },
+  "src/theme/index.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195077,
+    "ast_hash": "aea5325673f23c5ca907fbfc590fc889",
+    "semantic_hash": "aea5325673f23c5ca907fbfc590fc889"
+  },
+  "src/utils/dedup.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195085,
+    "ast_hash": "5243afbed6e169128a0dc47b7a48c4c1",
+    "semantic_hash": "5243afbed6e169128a0dc47b7a48c4c1"
+  },
+  "src/utils/dedup.test.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195094,
+    "ast_hash": "4ecf1fb9773874d4ac96cdc5126dc69e",
+    "semantic_hash": "4ecf1fb9773874d4ac96cdc5126dc69e"
+  },
+  "src/utils/generation.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195108,
+    "ast_hash": "d441299f3d723ab9723c8b7cb74b6545",
+    "semantic_hash": "d441299f3d723ab9723c8b7cb74b6545"
+  },
+  "src/utils/generation.test.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195118,
+    "ast_hash": "2fd631f7506cd9e95a03d9b55cae157a",
+    "semantic_hash": "2fd631f7506cd9e95a03d9b55cae157a"
+  },
+  "src/utils/multiplier.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195125,
+    "ast_hash": "67e246f8939936c502b8ec45fe6deed8",
+    "semantic_hash": "67e246f8939936c502b8ec45fe6deed8"
+  },
+  "src/utils/multiplier.test.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195137,
+    "ast_hash": "6666aa4726459f7d2f8464f4edf0422b",
+    "semantic_hash": "6666aa4726459f7d2f8464f4edf0422b"
+  },
+  "src/utils/parser.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195147,
+    "ast_hash": "a69a1dde337b5dd52601d873d495b3b9",
+    "semantic_hash": "a69a1dde337b5dd52601d873d495b3b9"
+  },
+  "src/utils/parser.test.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195154,
+    "ast_hash": "95d5d45288b8601975e332e6b1c10fe8",
+    "semantic_hash": "95d5d45288b8601975e332e6b1c10fe8"
+  },
+  "src/utils/roundtrip.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195163,
+    "ast_hash": "4eb193cda1d9b6adcc1aefb39269eec3",
+    "semantic_hash": "4eb193cda1d9b6adcc1aefb39269eec3"
+  },
+  "src/utils/roundtrip.test.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195173,
+    "ast_hash": "02c93374000c1f36fb54f6956e285e37",
+    "semantic_hash": "02c93374000c1f36fb54f6956e285e37"
+  },
+  "src/utils/rows.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.919518,
+    "ast_hash": "b0cc6d3f6bc2408c31447fe08830d468",
+    "semantic_hash": "b0cc6d3f6bc2408c31447fe08830d468"
+  },
+  "src/utils/rows.test.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.919519,
+    "ast_hash": "1948f450d467daa909d100ff7a8f1e0b",
+    "semantic_hash": "1948f450d467daa909d100ff7a8f1e0b"
+  },
+  "tailwind.config.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195197,
+    "ast_hash": "5d9bed3cdf752dd3faf21e092e3773ba",
+    "semantic_hash": "5d9bed3cdf752dd3faf21e092e3773ba"
+  },
+  "vite.config.js": {
+    "mtime": 1787214457.676667,
+    "seen": 1787443121.9195209,
+    "ast_hash": "d6839a0436c1f92c1ef368390408891d",
+    "semantic_hash": "d6839a0436c1f92c1ef368390408891d"
+  },
+  ".evidence/local-knowledge.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.9195216,
+    "ast_hash": "d5298ce320f09feac8e3df7b86b9c690",
+    "semantic_hash": "d5298ce320f09feac8e3df7b86b9c690"
+  },
+  ".evidence/plans/2026-08-18-governance-ci-four-gates-fixes.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.9195225,
+    "ast_hash": "150288702e260484d265480992fc1f79",
+    "semantic_hash": "150288702e260484d265480992fc1f79"
+  },
+  ".evidence/plans/2026-08-18-governance-ci-four-gates.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.9195235,
+    "ast_hash": "986a21bffd18a787f68aa0b861da40d9",
+    "semantic_hash": "986a21bffd18a787f68aa0b861da40d9"
+  },
+  ".evidence/plans/2026-08-20-locales-gate-prefix-regex.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.9195247,
+    "ast_hash": "53dffcccff32553c47ef14b68df09f72",
+    "semantic_hash": "53dffcccff32553c47ef14b68df09f72"
+  },
+  ".evidence/ship/2026-08-20-governance-ci-four-gates.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.9195254,
+    "ast_hash": "4fef59cb49031e7660e8e9073a7e10b4",
+    "semantic_hash": "4fef59cb49031e7660e8e9073a7e10b4"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R1.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.919526,
+    "ast_hash": "9380f74c79d84c8ae5f0d100b572e665",
+    "semantic_hash": "9380f74c79d84c8ae5f0d100b572e665"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R10.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.919527,
+    "ast_hash": "af9a2632ec374b2e5f5b31ddac8552df",
+    "semantic_hash": "af9a2632ec374b2e5f5b31ddac8552df"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R11.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.919528,
+    "ast_hash": "6c6407ea5a26b2a3e9bbf8d156eadc22",
+    "semantic_hash": "6c6407ea5a26b2a3e9bbf8d156eadc22"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R12.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.919529,
+    "ast_hash": "b0c6625417583e1c00551e2ef6a8904b",
+    "semantic_hash": "b0c6625417583e1c00551e2ef6a8904b"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R2.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.9195318,
+    "ast_hash": "d1cc42f67c22e3f37906ed92aa2cf37e",
+    "semantic_hash": "d1cc42f67c22e3f37906ed92aa2cf37e"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R3.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.9195328,
+    "ast_hash": "930e5faa080ce08b6388a5da8f234448",
+    "semantic_hash": "930e5faa080ce08b6388a5da8f234448"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R4.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.9195335,
+    "ast_hash": "108d848530e39ad882f01fe9e1ae3054",
+    "semantic_hash": "108d848530e39ad882f01fe9e1ae3054"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R5.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.9195347,
+    "ast_hash": "4ef76017786aa5f12fbbb2ff82b06592",
+    "semantic_hash": "4ef76017786aa5f12fbbb2ff82b06592"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R6.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.9195354,
+    "ast_hash": "f5b37e024198e0f3fb5f2524716bf19f",
+    "semantic_hash": "f5b37e024198e0f3fb5f2524716bf19f"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R7.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.9195364,
+    "ast_hash": "41308a2ae4736df7b75d41df85959784",
+    "semantic_hash": "41308a2ae4736df7b75d41df85959784"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R8.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.919537,
+    "ast_hash": "97aebe920b7cfd8608130cc920f3f3d9",
+    "semantic_hash": "97aebe920b7cfd8608130cc920f3f3d9"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R9-instrument.html": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.919538,
+    "ast_hash": "1b94e377189099f2e173a2d5a899ddc8",
+    "semantic_hash": "1b94e377189099f2e173a2d5a899ddc8"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R9.md": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.919539,
+    "ast_hash": "bc78843308d23d3405f085b72ba3b90c",
+    "semantic_hash": "bc78843308d23d3405f085b72ba3b90c"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates/U1.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195397,
+    "ast_hash": "1f829455c5fa590c21b3aa5779ba2c83",
+    "semantic_hash": "1f829455c5fa590c21b3aa5779ba2c83"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates/U2.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195404,
+    "ast_hash": "2e5f9e46dfc07d9cd7b2d0bb8a6f92b2",
+    "semantic_hash": "2e5f9e46dfc07d9cd7b2d0bb8a6f92b2"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates/U3.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195416,
+    "ast_hash": "7ca4ce454193bce1f99aadecf124d68f",
+    "semantic_hash": "7ca4ce454193bce1f99aadecf124d68f"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates/U4.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195423,
+    "ast_hash": "b94d647ecd047b5b6e9a243736d7e86b",
+    "semantic_hash": "b94d647ecd047b5b6e9a243736d7e86b"
+  },
+  ".evidence/work/2026-08-20-locales-gate-prefix-regex/U1.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.919543,
+    "ast_hash": "26cfc7f74e534120ba670e05895afaa0",
+    "semantic_hash": "26cfc7f74e534120ba670e05895afaa0"
+  },
+  ".github/workflows/ci.yml": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.919544,
+    "ast_hash": "b9c532903199ca050f26a9a01aa5cb54",
+    "semantic_hash": "b9c532903199ca050f26a9a01aa5cb54"
+  },
+  ".github/workflows/deploy.yml": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195502,
+    "ast_hash": "c8128b1551a93deb2107e1e71d1e30b9",
+    "semantic_hash": "c8128b1551a93deb2107e1e71d1e30b9"
+  },
+  "AGENTS.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.919551,
+    "ast_hash": "c1293251e6267ad67b110fa02564ad81",
+    "semantic_hash": "c1293251e6267ad67b110fa02564ad81"
+  },
+  "CLAUDE.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.919552,
+    "ast_hash": "1fef2e53b662510c6ad3a4dc5f3c92d0",
+    "semantic_hash": "1fef2e53b662510c6ad3a4dc5f3c92d0"
+  },
+  "CONTEXT.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.919553,
+    "ast_hash": "ebdcf75e350c3a4a0a26c4454ccf0785",
+    "semantic_hash": "ebdcf75e350c3a4a0a26c4454ccf0785"
+  },
+  "README.fa.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.919554,
+    "ast_hash": "d90bd52f7cb7f805d85fdda8198f88d4",
+    "semantic_hash": "d90bd52f7cb7f805d85fdda8198f88d4"
+  },
+  "README.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195547,
+    "ast_hash": "fbf83031e88b55c80ca5c0f3b4158f3d",
+    "semantic_hash": "fbf83031e88b55c80ca5c0f3b4158f3d"
+  },
+  "README.ru.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195557,
+    "ast_hash": "1e5ad046d96b6cf6a1926c068ac614d1",
+    "semantic_hash": "1e5ad046d96b6cf6a1926c068ac614d1"
+  },
+  "README.zh.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195566,
+    "ast_hash": "fcfb2fe5f7f1246dae49b4aefde3b59e",
+    "semantic_hash": "fcfb2fe5f7f1246dae49b4aefde3b59e"
+  },
+  "SPEC.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195573,
+    "ast_hash": "3a798bcfdee88b07870dc968b5cad66c",
+    "semantic_hash": "3a798bcfdee88b07870dc968b5cad66c"
+  },
+  "docs/adr/0001-cdn-subdomain-field.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195583,
+    "ast_hash": "87890187ce2b269e40c3445266740c67",
+    "semantic_hash": "87890187ce2b269e40c3445266740c67"
+  },
+  "docs/adr/0002-persian-translation-register.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195595,
+    "ast_hash": "bb255d2908ba58ea21bbec44c79fbff4",
+    "semantic_hash": "bb255d2908ba58ea21bbec44c79fbff4"
+  },
+  "docs/adr/0003-cdn-subdomain-field-value-semantics.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195604,
+    "ast_hash": "0c29c13abc22f9955124d4a1a23867c8",
+    "semantic_hash": "0c29c13abc22f9955124d4a1a23867c8"
+  },
+  "docs/adr/0004-cdn-compatibility-gate.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195611,
+    "ast_hash": "781acb34001269150a19e3484d001e73",
+    "semantic_hash": "781acb34001269150a19e3484d001e73"
+  },
+  "docs/adr/0005-shadowsocks-xray-native-dialect-only.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195623,
+    "ast_hash": "85f0b403f998b424828b448677f11a0d",
+    "semantic_hash": "85f0b403f998b424828b448677f11a0d"
+  },
+  "docs/adr/0006-normalized-link-identity-dedup.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.919563,
+    "ast_hash": "0372723948c4e1bbafd3266ea7994c17",
+    "semantic_hash": "0372723948c4e1bbafd3266ea7994c17"
+  },
+  "docs/adr/0007-vmess-payload-clean-break.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.919564,
+    "ast_hash": "03178d6469362059b29aabe8c30baadd",
+    "semantic_hash": "03178d6469362059b29aabe8c30baadd"
+  },
+  "docs/agents/domain.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.919565,
+    "ast_hash": "35089ed6a70a657c91fd100ade31b642",
+    "semantic_hash": "35089ed6a70a657c91fd100ade31b642"
+  },
+  "docs/agents/issue-tracker.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.919566,
+    "ast_hash": "3cd8509285524d31a33279b8cb0870e5",
+    "semantic_hash": "3cd8509285524d31a33279b8cb0870e5"
+  },
+  "docs/agents/persian-style.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195669,
+    "ast_hash": "ad1665682ecf92898916b83b57ad305f",
+    "semantic_hash": "ad1665682ecf92898916b83b57ad305f"
+  },
+  "docs/agents/triage-labels.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195676,
+    "ast_hash": "51e5c72ce46ef382f63a0dae5a4cc3ed",
+    "semantic_hash": "51e5c72ce46ef382f63a0dae5a4cc3ed"
+  },
+  "docs/ideation/2026-08-14-open-ideation.html": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195685,
+    "ast_hash": "b24374d21bffddc8a8c24c1995b247c6",
+    "semantic_hash": "b24374d21bffddc8a8c24c1995b247c6"
+  },
+  "docs/plans/2026-08-14-0117-fix-vmess-round-trip-gate-plan.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195697,
+    "ast_hash": "7b7ecd2d63f782a2c94b1e79ff8adc9a",
+    "semantic_hash": "7b7ecd2d63f782a2c94b1e79ff8adc9a"
+  },
+  "docs/solutions/logic-errors/vmess-base64-percent-encoding-mismatch.md": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195704,
+    "ast_hash": "0b044b6ee291bec6bcde07a37f8ad7b2",
+    "semantic_hash": "0b044b6ee291bec6bcde07a37f8ad7b2"
+  },
+  "index.html": {
+    "mtime": 1787214457.672667,
+    "seen": 1787443121.9195712,
+    "ast_hash": "9c34c526f28e4883a70e2ab6b72fbb97",
+    "semantic_hash": "9c34c526f28e4883a70e2ab6b72fbb97"
+  },
+  ".evidence/work/2026-08-18-governance-ci-four-gates-fixes/R9-measured.png": {
+    "mtime": 1787214457.668667,
+    "seen": 1787443121.919572,
+    "ast_hash": "3024b00deb1ba9e788e2f014ee9aedb6",
+    "semantic_hash": "3024b00deb1ba9e788e2f014ee9aedb6"
+  }
+}
